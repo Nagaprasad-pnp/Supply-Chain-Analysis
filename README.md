@@ -24,7 +24,7 @@ This project focuses on analyzing supply chain operations using Power BI. An int
 ## 📊 Dashboard Screenshots
 
 ### 1. Supplier Analysis
-![supplier analysis](supplier%20analysis.png))
+![supplier analysis](supplier%20analysis.png)
 
 ### 2. Inventory Analysis
 ![inventory analysis](inventory%20analysis.png)
@@ -39,7 +39,7 @@ This project focuses on analyzing supply chain operations using Power BI. An int
 ![revenue analysis](revenue%20analysis.png)
 
 ### 6. Manufacturing & Quality Analysis
-![Manufacturing & quality analysis](Manufacturing%20%26%20quality%20analysis.png)
+![Manufacturing&quality analysis](Manufacturing%20%26%20quality%20analysis.png)
 
 
 ## 📁 Project Deliverables
