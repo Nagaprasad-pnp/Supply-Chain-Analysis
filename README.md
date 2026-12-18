@@ -60,14 +60,11 @@ The dashboard provides an interactive view of supply chain performance, helping 
 - Support data-driven operational decisions.
 
 
-## 📁 Project Resources
-
-
 ## 📂 Project Resources
 
-- [Power BI Dashboard (.pbix)](./Supply Chain Analysis Dashboard.pbix)
-- [Project Documentation (.docx)](./Project Documentation.docx)
-- [Project Presentation (.pptx)](./Project Presentation.pptx)
+- [Power BI Dashboard (.pbix)](./Supply%20Chain%20Analysis%20Dashboard.pbix)
+- [Project Documentation (.docx)](./Project%20Documentation.docx)
+- [Project Presentation (.pptx)](./Project%20Presentation.pptx)
 
 
 ## 💡 Skills Demonstrated
