@@ -1,2 +1,70 @@
-# Supply-Chain-Analysis
-Interactive Supply Chain Analytics Dashboard using Power BI
+# Supply Chain Analysis | Power BI Dashboard
+
+## 📌 Project Overview
+
+This project focuses on analyzing supply chain operations using Power BI. An interactive six-page dashboard was developed to monitor business performance, track key metrics, identify trends, and support data-driven decision-making.
+
+## 🎯 Project Objectives
+
+- Analyze supply chain performance and operational efficiency.
+- Monitor key business performance indicators (KPIs).
+- Identify trends and patterns in supply chain operations.
+- Present business insights through interactive visualizations.
+
+## 🛠️ Tools & Technologies
+
+- Microsoft Power BI
+- Power Query
+- DAX
+- Microsoft Excel
+- Data Cleaning and Transformation
+- Data Modeling and Visualization
+
+
+## 📊 Dashboard Screenshots
+
+### 1. Supplier Analysis
+![Supplier Analysis](supplier.png)
+
+### 2. Inventory Analysis
+![Inventory Analysis](inventory.png)
+
+### 3. Logistics Analysis
+![Logistics Analysis](logistics.png)
+
+### 4. Product Analysis
+![Product Analysis](product.png)
+
+### 5. Revenue Analysis
+![Revenue Analysis](revenue.png)
+
+### 6. Manufacturing & Quality Analysis
+![Manufacturing & Quality Analysis](manufacturing%20%26%20quality%20analysis.png)
+
+
+## 📁 Project Deliverables
+
+- Power BI interactive dashboard (.pbix)
+- Project documentation (.docx)
+- Project presentation (.pptx)
+- Six dashboard screenshots
+
+## 💡 Skills Demonstrated
+
+- Data Analysis
+- Data Cleaning and Transformation
+- Power Query
+- DAX
+- Data Modeling
+- KPI Development
+- Business Intelligence
+- Dashboard Development
+
+## 👨‍💻 Author
+
+**Naga Prasad P.**
+
+Data Analytics | SQL | Python | Power BI | Excel
+
+- GitHub: https://github.com/Nagaprasad-pnp
+- LinkedIn: https://linkedin.com/in/naga-prasad-pamarthi-27bb58177
