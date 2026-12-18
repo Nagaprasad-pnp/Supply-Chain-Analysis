@@ -41,13 +41,34 @@ This project focuses on analyzing supply chain operations using Power BI. An int
 ### 6. Manufacturing & Quality Analysis
 ![Manufacturing&quality analysis](Screenshots/Manufacturing&quality%20analysis.png)
 
+## 🔍 Project Analysis & Key Insights
 
-## 📁 Project Deliverables
+### Analysis Performed
+- **Supplier Analysis:** Evaluated supplier-related performance and trends.
+- **Inventory Analysis:** Examined inventory levels and stock-related patterns.
+- **Logistics Analysis:** Analyzed logistics operations and delivery performance.
+- **Product Analysis:** Explored product-level performance.
+- **Revenue Analysis:** Evaluated revenue trends and business performance.
+- **Manufacturing & Quality Analysis:** Examined manufacturing operations and quality metrics.
 
-- Power BI interactive dashboard (.pbix)
-- Project documentation (.docx)
-- Project presentation (.pptx)
-- Six dashboard screenshots
+### Key Business Insights
+The dashboard provides an interactive view of supply chain performance, helping business stakeholders:
+- Monitor operational KPIs.
+- Identify performance trends.
+- Compare supplier and product performance.
+- Understand inventory and logistics patterns.
+- Support data-driven operational decisions.
+
+
+## 📁 Project Resources
+
+
+## 📂 Project Resources
+
+- [Power BI Dashboard (.pbix)](./Supply Chain Analysis Dashboard.pbix)
+- [Project Documentation (.docx)](./Project Documentation.docx)
+- [Project Presentation (.pptx)](./Project Presentation.pptx)
+
 
 ## 💡 Skills Demonstrated
 
