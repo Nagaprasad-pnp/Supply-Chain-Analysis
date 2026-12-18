@@ -39,7 +39,7 @@ This project focuses on analyzing supply chain operations using Power BI. An int
 ![revenue analysis](Screenshots/revenue%20analysis.png)
 
 ### 6. Manufacturing & Quality Analysis
-![Manufacturing&quality analysis](Screenshots/Manufacturing%20%26%20quality%20analysis.png)
+![Manufacturing&quality analysis](Screenshots/Manufacturing&quality%20analysis.png)
 
 
 ## 📁 Project Deliverables
